@@ -11,33 +11,51 @@ Local end-to-end tools to download, organize, and access gridded Earth observati
 <table width="850">
   <thead>
     <tr>
+      <th width="60" align="center">Index</th>
       <th width="200" align="left">Repository</th>
-      <th width="440" align="left">Focus</th>
+      <th width="380" align="left">Focus</th>
       <th width="210" align="left">Resource</th>
     </tr>
   </thead>
   <tbody>
     <tr>
+      <td align="center">1</td>
       <td>🛰️ <a href="https://github.com/ottoKae/S1-GRiTS">S1-GRiTS</a></td>
       <td>Sentinel-1 SAR time series</td>
       <td><a href="https://github.com/ottoKae/S1-GRiTS"><img src="https://img.shields.io/badge/Code-GitHub-green" alt="Code"></a> <a href="https://github.com/ottoKae/S1-GRiTS"><img src="https://img.shields.io/github/stars/ottoKae/S1-GRiTS?style=social" alt="GitHub stars"></a></td>
     </tr>
     <tr>
+      <td align="center">2</td>
       <td>🌈 <a href="https://github.com/ottoKae/S2-GRiTS">S2-GRiTS</a></td>
       <td>Sentinel-2 scenes at native resolution</td>
       <td><a href="https://github.com/ottoKae/S2-GRiTS"><img src="https://img.shields.io/badge/Code-GitHub-green" alt="Code"></a> <a href="https://github.com/ottoKae/S2-GRiTS"><img src="https://img.shields.io/github/stars/ottoKae/S2-GRiTS?style=social" alt="GitHub stars"></a></td>
     </tr>
     <tr>
+      <td align="center">3</td>
       <td>🌍 <a href="https://github.com/ottoKae/LandSat-GRiTS">LandSat-GRiTS</a></td>
       <td>Landsat Collection 2 time series</td>
       <td><a href="https://github.com/ottoKae/LandSat-GRiTS"><img src="https://img.shields.io/badge/Code-GitHub-green" alt="Code"></a> <a href="https://github.com/ottoKae/LandSat-GRiTS"><img src="https://img.shields.io/github/stars/ottoKae/LandSat-GRiTS?style=social" alt="GitHub stars"></a></td>
     </tr>
     <tr>
+      <td align="center">4</td>
+      <td>🌐 <a href="https://github.com/ottoKae/HLS-GRiTS">HLS-GRiTS</a></td>
+      <td>30 m harmonized Landsat and Sentinel-2 time series</td>
+      <td><a href="https://github.com/ottoKae/HLS-GRiTS"><img src="https://img.shields.io/badge/Code-GitHub-green" alt="Code"></a> <a href="https://github.com/ottoKae/HLS-GRiTS"><img src="https://img.shields.io/github/stars/ottoKae/HLS-GRiTS?style=social" alt="GitHub stars"></a></td>
+    </tr>
+    <tr>
+      <td align="center">5</td>
+      <td>📡 <a href="https://github.com/ottoKae/LiDAR-GRiTS">LiDAR-GRiTS</a></td>
+      <td>GEDI, ICESat-2 and ICESat lidar observations</td>
+      <td><a href="https://github.com/ottoKae/LiDAR-GRiTS"><img src="https://img.shields.io/badge/Code-GitHub-green" alt="Code"></a> <a href="https://github.com/ottoKae/LiDAR-GRiTS"><img src="https://img.shields.io/github/stars/ottoKae/LiDAR-GRiTS?style=social" alt="GitHub stars"></a></td>
+    </tr>
+    <tr>
+      <td align="center">6</td>
       <td>🧠 <a href="https://github.com/ottoKae/AEF-GRiTS">AEF-GRiTS</a></td>
       <td>Annual AEF embeddings</td>
       <td><a href="https://github.com/ottoKae/AEF-GRiTS"><img src="https://img.shields.io/badge/Code-GitHub-green" alt="Code"></a> <a href="https://github.com/ottoKae/AEF-GRiTS"><img src="https://img.shields.io/github/stars/ottoKae/AEF-GRiTS?style=social" alt="GitHub stars"></a></td>
     </tr>
     <tr>
+      <td align="center">7</td>
       <td>🔗 <a href="https://github.com/ottoKae/GRiTS-Resolver">GRiTS-Resolver</a></td>
       <td>Data access and alignment across GRiTS Data Cube</td>
       <td><a href="https://github.com/ottoKae/GRiTS-Resolver"><img src="https://img.shields.io/badge/Code-GitHub-green" alt="Code"></a> <a href="https://github.com/ottoKae/GRiTS-Resolver"><img src="https://img.shields.io/github/stars/ottoKae/GRiTS-Resolver?style=social" alt="GitHub stars"></a></td>
