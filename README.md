@@ -70,20 +70,23 @@ Local end-to-end tools to download, organize, and access gridded Earth observati
 <table width="850">
   <thead>
     <tr>
-      <th width="170" align="left">Topic</th>
-      <th width="350" align="left">Title</th>
+      <th width="60" align="center">Index</th>
+      <th width="150" align="left">Topic</th>
+      <th width="310" align="left">Title</th>
       <th width="210" align="left">Resource</th>
       <th width="120" align="left">Publication</th>
     </tr>
   </thead>
   <tbody>
     <tr>
+      <td align="center">1</td>
       <td>Sentinel-1 Data Cube</td>
       <td><a href="https://github.com/ottoKae/S1-GRiTS">Sentinel-1 Gridded Time Series (S1-GRiTS): Geometry-traceable SAR Data Cubes for decadal vegetation monitoring in cloud-prone regions</a></td>
       <td><a href="https://github.com/ottoKae/S1-GRiTS"><img src="https://img.shields.io/badge/Code-GitHub-green" alt="Code"></a> <a href="https://github.com/ottoKae/S1-GRiTS"><img src="https://img.shields.io/github/stars/ottoKae/S1-GRiTS?style=social" alt="GitHub stars"></a></td>
       <td>Under Review</td>
     </tr>
     <tr>
+      <td align="center">2</td>
       <td>Plantation Harvest Monitoring</td>
       <td><a href="https://github.com/ottoKae/windowed_CUSUM_balsa">Mapping rotational harvesting from decadal Sentinel-1 time series with windowed CuSum: A case study of Ecuadorian balsa plantations</a></td>
       <td><a href="https://github.com/ottoKae/windowed_CUSUM_balsa"><img src="https://img.shields.io/badge/Code-GitHub-green" alt="Code"></a> <a href="https://github.com/ottoKae/windowed_CUSUM_balsa"><img src="https://img.shields.io/github/stars/ottoKae/windowed_CUSUM_balsa?style=social" alt="GitHub stars"></a></td>
@@ -99,13 +102,15 @@ Local end-to-end tools to download, organize, and access gridded Earth observati
 <table width="850">
   <thead>
     <tr>
+      <th width="60" align="center">Index</th>
       <th width="200" align="left">Tool</th>
-      <th width="440" align="left">Focus</th>
+      <th width="380" align="left">Focus</th>
       <th width="210" align="left">Resource</th>
     </tr>
   </thead>
   <tbody>
     <tr>
+      <td align="center">1</td>
       <td>📚 <a href="https://github.com/ottoKae/paper-fulltext-fetcher">Paper Fulltext Fetcher</a></td>
       <td>Retrieve authorized paper full texts, build structured corpora, and support AI-assisted reading</td>
       <td><a href="https://github.com/ottoKae/paper-fulltext-fetcher"><img src="https://img.shields.io/badge/Code-GitHub-green" alt="Code"></a> <a href="https://github.com/ottoKae/paper-fulltext-fetcher"><img src="https://img.shields.io/github/stars/ottoKae/paper-fulltext-fetcher?style=social" alt="GitHub stars"></a></td>
