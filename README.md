@@ -12,8 +12,8 @@ Local end-to-end tools to download, organize, and access gridded Earth observati
   <thead>
     <tr>
       <th width="60" align="center">Index</th>
-      <th width="200" align="left">Repository</th>
-      <th width="380" align="left">Focus</th>
+      <th width="160" align="left">Repository</th>
+      <th width="420" align="left">Focus</th>
       <th width="210" align="left">Resource</th>
     </tr>
   </thead>
