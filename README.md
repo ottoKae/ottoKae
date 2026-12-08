@@ -115,5 +115,11 @@ Local end-to-end tools to download, organize, and access gridded Earth observati
       <td>Retrieve authorized paper full texts, build structured corpora, and support AI-assisted reading</td>
       <td><a href="https://github.com/ottoKae/paper-fulltext-fetcher"><img src="https://img.shields.io/badge/Code-GitHub-green" alt="Code"></a> <a href="https://github.com/ottoKae/paper-fulltext-fetcher"><img src="https://img.shields.io/github/stars/ottoKae/paper-fulltext-fetcher?style=social" alt="GitHub stars"></a></td>
     </tr>
+    <tr>
+      <td align="center">2</td>
+      <td>🗂️ <a href="https://github.com/ottoKae/rs-repo-manager">RS Repo Manager</a></td>
+      <td>Create, inspect, and organize remote-sensing research and data-pipeline repositories with coding agents</td>
+      <td><a href="https://github.com/ottoKae/rs-repo-manager"><img src="https://img.shields.io/badge/Code-GitHub-green" alt="Code"></a> <a href="https://github.com/ottoKae/rs-repo-manager"><img src="https://img.shields.io/github/stars/ottoKae/rs-repo-manager?style=social" alt="GitHub stars"></a></td>
+    </tr>
   </tbody>
 </table>
