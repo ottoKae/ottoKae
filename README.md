@@ -56,6 +56,12 @@ Local end-to-end tools to download, organize, and access gridded Earth observati
     </tr>
     <tr>
       <td align="center">7</td>
+      <td>🪐 <a href="https://github.com/ottoKae/PS-GRiTS">PS-GRiTS</a></td>
+      <td>Planet Basemap mosaics and PlanetScope scene time series</td>
+      <td><a href="https://github.com/ottoKae/PS-GRiTS"><img src="https://img.shields.io/badge/Code-GitHub-green" alt="Code"></a> <a href="https://github.com/ottoKae/PS-GRiTS"><img src="https://img.shields.io/github/stars/ottoKae/PS-GRiTS?style=social" alt="GitHub stars"></a></td>
+    </tr>
+    <tr>
+      <td align="center">8</td>
       <td>🔗 <a href="https://github.com/ottoKae/GRiTS-Resolver">GRiTS-Resolver</a></td>
       <td>Data access and alignment across GRiTS Data Cube</td>
       <td><a href="https://github.com/ottoKae/GRiTS-Resolver"><img src="https://img.shields.io/badge/Code-GitHub-green" alt="Code"></a> <a href="https://github.com/ottoKae/GRiTS-Resolver"><img src="https://img.shields.io/github/stars/ottoKae/GRiTS-Resolver?style=social" alt="GitHub stars"></a></td>
