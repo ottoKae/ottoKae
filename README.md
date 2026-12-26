@@ -2,7 +2,7 @@
 
 ---
 
-### 🧊 GRiTS Data Cube
+### 🧊 GRiTS Data Cubes
 
 Local end-to-end tools to download, organize, and access gridded Earth observation data for long-term global monitoring.
 
@@ -62,8 +62,14 @@ Local end-to-end tools to download, organize, and access gridded Earth observati
     </tr>
     <tr>
       <td align="center">8</td>
+      <td>🌃 <a href="https://github.com/ottoKae/NTL-GRiTS">NTL-GRiTS</a></td>
+      <td>NASA Black Marble nighttime lights</td>
+      <td><a href="https://github.com/ottoKae/NTL-GRiTS"><img src="https://img.shields.io/badge/Code-GitHub-green" alt="Code"></a> <a href="https://github.com/ottoKae/NTL-GRiTS"><img src="https://img.shields.io/github/stars/ottoKae/NTL-GRiTS?style=social" alt="GitHub stars"></a></td>
+    </tr>
+    <tr>
+      <td align="center">9</td>
       <td>🔗 <a href="https://github.com/ottoKae/GRiTS-Resolver">GRiTS-Resolver</a></td>
-      <td>Data access and alignment across GRiTS Data Cube</td>
+      <td>Access and alignment for GRiTS Data Cubes</td>
       <td><a href="https://github.com/ottoKae/GRiTS-Resolver"><img src="https://img.shields.io/badge/Code-GitHub-green" alt="Code"></a> <a href="https://github.com/ottoKae/GRiTS-Resolver"><img src="https://img.shields.io/github/stars/ottoKae/GRiTS-Resolver?style=social" alt="GitHub stars"></a></td>
     </tr>
   </tbody>
