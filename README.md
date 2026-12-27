@@ -4,7 +4,7 @@
 
 ### 🧊 GRiTS Data Cubes
 
-Local end-to-end tools to download, organize, and access gridded Earth observation data for long-term global monitoring.
+Local end-to-end tools to download, organize, and access satellite and ground observations for long-term global monitoring.
 
 *Spatiotemporal data cubes with **direct agentic access**.*
 
@@ -12,9 +12,9 @@ Local end-to-end tools to download, organize, and access gridded Earth observati
   <thead>
     <tr>
       <th width="60" align="center">Index</th>
-      <th width="160" align="left">Repository</th>
-      <th width="420" align="left">Focus</th>
-      <th width="210" align="left">Resource</th>
+      <th width="180" align="left">Repository</th>
+      <th width="405" align="left">Focus</th>
+      <th width="205" align="left">Resource</th>
     </tr>
   </thead>
   <tbody>
@@ -57,7 +57,7 @@ Local end-to-end tools to download, organize, and access gridded Earth observati
     <tr>
       <td align="center">7</td>
       <td>🪐 <a href="https://github.com/ottoKae/PS-GRiTS">PS-GRiTS</a></td>
-      <td>Planet Basemap mosaics and PlanetScope scene time series</td>
+      <td>Planet Basemap mosaics and PlanetScope scenes</td>
       <td><a href="https://github.com/ottoKae/PS-GRiTS"><img src="https://img.shields.io/badge/Code-GitHub-green" alt="Code"></a> <a href="https://github.com/ottoKae/PS-GRiTS"><img src="https://img.shields.io/github/stars/ottoKae/PS-GRiTS?style=social" alt="GitHub stars"></a></td>
     </tr>
     <tr>
@@ -68,6 +68,12 @@ Local end-to-end tools to download, organize, and access gridded Earth observati
     </tr>
     <tr>
       <td align="center">9</td>
+      <td>📷 <a href="https://github.com/ottoKae/PhenoCam-GRiTS">PhenoCam-GRiTS</a></td>
+      <td>Long-term greenness records and site photos</td>
+      <td><a href="https://github.com/ottoKae/PhenoCam-GRiTS"><img src="https://img.shields.io/badge/Code-GitHub-green" alt="Code"></a> <a href="https://github.com/ottoKae/PhenoCam-GRiTS"><img src="https://img.shields.io/github/stars/ottoKae/PhenoCam-GRiTS?style=social" alt="GitHub stars"></a></td>
+    </tr>
+    <tr>
+      <td align="center">10</td>
       <td>🔗 <a href="https://github.com/ottoKae/GRiTS-Resolver">GRiTS-Resolver</a></td>
       <td>Access and alignment for GRiTS Data Cubes</td>
       <td><a href="https://github.com/ottoKae/GRiTS-Resolver"><img src="https://img.shields.io/badge/Code-GitHub-green" alt="Code"></a> <a href="https://github.com/ottoKae/GRiTS-Resolver"><img src="https://img.shields.io/github/stars/ottoKae/GRiTS-Resolver?style=social" alt="GitHub stars"></a></td>
