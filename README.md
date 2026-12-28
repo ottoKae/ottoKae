@@ -13,8 +13,8 @@ Local end-to-end tools to download, organize, and access satellite and ground ob
     <tr>
       <th width="60" align="center">Index</th>
       <th width="180" align="left">Repository</th>
-      <th width="405" align="left">Focus</th>
-      <th width="205" align="left">Resource</th>
+      <th width="370" align="left">Focus</th>
+      <th width="240" align="left">Resource</th>
     </tr>
   </thead>
   <tbody>
@@ -52,7 +52,7 @@ Local end-to-end tools to download, organize, and access satellite and ground ob
       <td align="center">6</td>
       <td>🌐 <a href="https://github.com/ottoKae/HLS-GRiTS">HLS-GRiTS</a></td>
       <td>30 m harmonized Landsat and Sentinel-2 time series</td>
-      <td><a href="https://github.com/ottoKae/HLS-GRiTS"><img src="https://img.shields.io/badge/Code-GitHub-green" alt="Code"></a> <a href="https://github.com/ottoKae/HLS-GRiTS"><img src="https://img.shields.io/github/stars/ottoKae/HLS-GRiTS?style=social" alt="GitHub stars"></a></td>
+      <td><a href="https://github.com/ottoKae/HLS-GRiTS"><img src="https://img.shields.io/badge/Code-GitHub-green" alt="Code"></a> <a href="https://github.com/ottoKae/HLS-GRiTS"><img src="https://img.shields.io/github/stars/ottoKae/HLS-GRiTS?style=social&amp;label=Stars" alt="GitHub stars"></a></td>
     </tr>
     <tr>
       <td align="center">7</td>
