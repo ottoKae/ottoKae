@@ -4,9 +4,11 @@
 
 ### 🧊 GRiTS Data Cubes
 
-Local end-to-end tools to download, organize, and access satellite and ground observations for long-term global monitoring.
+Track one location over time with **12 tools** for satellite, weather and field observations.
 
-*Spatiotemporal data cubes with **direct agentic access**.*
+**[Series guide](https://github.com/ottoKae/GRiTS-Resolver)** · [中文指南](https://github.com/ottoKae/GRiTS-Resolver/blob/main/README.zh-CN.md) · [Shenzhen Bay time series](https://github.com/ottoKae/GRiTS-Resolver#shenzhen-bay-time-series)
+
+Use [GRiTS-Resolver](https://github.com/ottoKae/GRiTS-Resolver#grits-resolver) to read local Sentinel-1 and Sentinel-2 cubes together in Python.
 
 <table width="850">
   <thead>
@@ -39,7 +41,7 @@ Local end-to-end tools to download, organize, and access satellite and ground ob
     <tr>
       <td align="center">4</td>
       <td>🌬️ <a href="https://github.com/ottoKae/S5P-GRiTS">S5P-GRiTS</a></td>
-      <td>Sentinel-5P TROPOMI atmospheric time series</td>
+      <td>Sentinel-5P atmospheric composition</td>
       <td><a href="https://github.com/ottoKae/S5P-GRiTS"><img src="https://img.shields.io/badge/Code-GitHub-green" alt="Code"></a> <a href="https://github.com/ottoKae/S5P-GRiTS"><img src="https://img.shields.io/github/stars/ottoKae/S5P-GRiTS?style=social" alt="GitHub stars"></a></td>
     </tr>
     <tr>
@@ -51,13 +53,13 @@ Local end-to-end tools to download, organize, and access satellite and ground ob
     <tr>
       <td align="center">6</td>
       <td>🌐 <a href="https://github.com/ottoKae/HLS-GRiTS">HLS-GRiTS</a></td>
-      <td>30 m harmonized Landsat and Sentinel-2 time series</td>
+      <td>Landsat and Sentinel-2 at 30 m</td>
       <td><a href="https://github.com/ottoKae/HLS-GRiTS"><img src="https://img.shields.io/badge/Code-GitHub-green" alt="Code"></a> <a href="https://github.com/ottoKae/HLS-GRiTS"><img src="https://img.shields.io/github/stars/ottoKae/HLS-GRiTS?style=social&amp;label=Stars" alt="GitHub stars"></a></td>
     </tr>
     <tr>
       <td align="center">7</td>
       <td>📡 <a href="https://github.com/ottoKae/LiDAR-GRiTS">LiDAR-GRiTS</a></td>
-      <td>GEDI, ICESat-2 and ICESat lidar observations</td>
+      <td>GEDI, ICESat-2 and ICESat lidar</td>
       <td><a href="https://github.com/ottoKae/LiDAR-GRiTS"><img src="https://img.shields.io/badge/Code-GitHub-green" alt="Code"></a> <a href="https://github.com/ottoKae/LiDAR-GRiTS"><img src="https://img.shields.io/github/stars/ottoKae/LiDAR-GRiTS?style=social" alt="GitHub stars"></a></td>
     </tr>
     <tr>
@@ -69,7 +71,7 @@ Local end-to-end tools to download, organize, and access satellite and ground ob
     <tr>
       <td align="center">9</td>
       <td>🪐 <a href="https://github.com/ottoKae/PS-GRiTS">PS-GRiTS</a></td>
-      <td>Planet Basemap mosaics and PlanetScope scenes</td>
+      <td>PlanetScope scenes and basemaps</td>
       <td><a href="https://github.com/ottoKae/PS-GRiTS"><img src="https://img.shields.io/badge/Code-GitHub-green" alt="Code"></a> <a href="https://github.com/ottoKae/PS-GRiTS"><img src="https://img.shields.io/github/stars/ottoKae/PS-GRiTS?style=social" alt="GitHub stars"></a></td>
     </tr>
     <tr>
@@ -87,14 +89,8 @@ Local end-to-end tools to download, organize, and access satellite and ground ob
     <tr>
       <td align="center">12</td>
       <td>📷 <a href="https://github.com/ottoKae/PhenoCam-GRiTS">PhenoCam-GRiTS</a></td>
-      <td>Long-term greenness records and site photos</td>
+      <td>Site photos and greenness time series</td>
       <td><a href="https://github.com/ottoKae/PhenoCam-GRiTS"><img src="https://img.shields.io/badge/Code-GitHub-green" alt="Code"></a> <a href="https://github.com/ottoKae/PhenoCam-GRiTS"><img src="https://img.shields.io/github/stars/ottoKae/PhenoCam-GRiTS?style=social" alt="GitHub stars"></a></td>
-    </tr>
-    <tr>
-      <td align="center">13</td>
-      <td>🔗 <a href="https://github.com/ottoKae/GRiTS-Resolver">GRiTS-Resolver</a></td>
-      <td>Access and alignment for GRiTS Data Cubes</td>
-      <td><a href="https://github.com/ottoKae/GRiTS-Resolver"><img src="https://img.shields.io/badge/Code-GitHub-green" alt="Code"></a> <a href="https://github.com/ottoKae/GRiTS-Resolver"><img src="https://img.shields.io/github/stars/ottoKae/GRiTS-Resolver?style=social" alt="GitHub stars"></a></td>
     </tr>
   </tbody>
 </table>
