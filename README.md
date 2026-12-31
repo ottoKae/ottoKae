@@ -6,9 +6,9 @@
 
 Track one location over time with **12 tools** for satellite, weather and field observations.
 
-**[Series guide](https://github.com/ottoKae/GRiTS-Resolver)** · [中文指南](https://github.com/ottoKae/GRiTS-Resolver/blob/main/README.zh-CN.md) · [Shenzhen Bay time series](https://github.com/ottoKae/GRiTS-Resolver#shenzhen-bay-time-series)
+**[GRiTS Agent](https://github.com/ottoKae/GRiTS_Data_Cubes_Agent)** · [中文指南](https://github.com/ottoKae/GRiTS_Data_Cubes_Agent/blob/main/README.zh-CN.md) · [Shenzhen Bay time series](https://github.com/ottoKae/GRiTS_Data_Cubes_Agent#shenzhen-bay-time-series)
 
-Use [GRiTS-Resolver](https://github.com/ottoKae/GRiTS-Resolver#grits-resolver) to read local Sentinel-1 and Sentinel-2 cubes together in Python.
+Use [GRiTS Agent](https://github.com/ottoKae/GRiTS_Data_Cubes_Agent#ai-agent) to explore the series and query supported local cubes from Python, the CLI or an AI assistant.
 
 <table width="850">
   <thead>
