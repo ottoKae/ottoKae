@@ -2,7 +2,7 @@
 
 ---
 
-### 🧊 GRiTS Data Cubes
+### 🧊 GRiTS Data Cubes Agent
 
 Track one location over time with **12 tools** for satellite, weather and field observations.
 
