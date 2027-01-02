@@ -153,5 +153,11 @@ Use [GRiTS Agent](https://github.com/ottoKae/GRiTS_Data_Cubes_Agent#ai-agent) to
       <td>Create, inspect, and organize remote-sensing research and data-pipeline repositories with coding agents</td>
       <td><a href="https://github.com/ottoKae/rs-repo-manager"><img src="https://img.shields.io/badge/Code-GitHub-green" alt="Code"></a> <a href="https://github.com/ottoKae/rs-repo-manager"><img src="https://img.shields.io/github/stars/ottoKae/rs-repo-manager?style=social" alt="GitHub stars"></a></td>
     </tr>
+    <tr>
+      <td align="center">3</td>
+      <td>🏸 <a href="https://github.com/ottoKae/badminton-rally-studio">Badminton Rally Studio</a></td>
+      <td>Trim breaks between rallies, track the shuttle, and create vertical highlights with synced scores</td>
+      <td><a href="https://github.com/ottoKae/badminton-rally-studio"><img src="https://img.shields.io/badge/Code-GitHub-green" alt="Code"></a> <a href="https://github.com/ottoKae/badminton-rally-studio"><img src="https://img.shields.io/github/stars/ottoKae/badminton-rally-studio?style=social" alt="GitHub stars"></a></td>
+    </tr>
   </tbody>
 </table>
